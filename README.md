@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Sushant Shekhar</h1>
-<h3 align="center">A passionate Engineer| Lead Strategist | Architect | Security interested in emerging technologies</h3>
+<h3 align="center">A passionate AI Engineer| Lead Strategist | Architect | Security interested in emerging technologies</h3>
 
-- 🔭 I’m currently working on **Recommendation Engine**
+- 🔭 I’m currently working on **AI Assisted Talent Accqusation Assistant**
 
-- 🌱 I’m currently learning **Agentic AI, ML tools**
+- 🌱 I’m currently Honing **Agentic AI, ML, Ops tools**
 
-- 💬 Ask me about **JAVA, JVM, Cloud, Python**
+- 💬 Ask me about **JAVA, JVM, Cloud, Python, Go, RAG, AI**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
